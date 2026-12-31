@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Hexchat logo v2: a mint hexagon "badge" (hex = Hexchat) that reads as
+         a chat bubble, with a simple anonymous "incognito glasses" mark
+         inside it instead of any face - nobody's identity, just a shape. -->
+
+    <!-- Outer hexagon, solid mint -->
+    <path
+        android:fillColor="@color/ic_launcher_mint"
+        android:pathData="M54,18 L78,32 L78,60 L54,74 L30,60 L30,32 Z" />
+
+    <!-- Inner hexagon cut-out in the background color, leaving a mint ring
+         and a small tail at the bottom-right so the badge reads as a bubble -->
+    <path
+        android:fillColor="@color/ic_launcher_background"
+        android:pathData="M54,27 L71,37 L71,55 L54,65 L37,55 L37,37 Z" />
+    <path
+        android:fillColor="@color/ic_launcher_mint"
+        android:pathData="M64,60 L74,60 L64,70 Z" />
+    <path
+        android:fillColor="@color/ic_launcher_background"
+        android:pathData="M65.5,61.5 L71,61.5 L65.5,67 Z" />
+
+    <!-- Anonymous "glasses" mark, centered in the inner hexagon -->
+    <path
+        android:fillColor="@color/ic_launcher_mint"
+        android:pathData="M39,45 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 Z
+                           M57,45 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 Z" />
+    <path
+        android:fillColor="@color/ic_launcher_background"
+        android:pathData="M42,45 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z
+                           M60,45 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z" />
+    <path
+        android:fillColor="@color/ic_launcher_mint"
+        android:pathData="M45,44 h18 v3 h-18 Z" />
+    <path
+        android:fillColor="@color/ic_launcher_mint"
+        android:pathData="M33,43 L39,45.5 L33,48 Z" />
+    <path
+        android:fillColor="@color/ic_launcher_mint"
+        android:pathData="M75,43 L69,45.5 L75,48 Z" />
+</vector>

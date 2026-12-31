@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hexchat</string>
+
+    <string name="onboarding_title">Hexchat\'e hoş geldin</string>
+    <string name="onboarding_subtitle">Hesap yok, telefon numarası yok. Sadece bir takma ad seç ve anonim olarak konuşmaya başla.</string>
+    <string name="onboarding_username_label">Takma adın</string>
+    <string name="onboarding_username_placeholder">ör. golgekurt42</string>
+    <string name="onboarding_continue">Devam et</string>
+    <string name="onboarding_privacy_note">Takma adın dışında hiçbir kimlik bilgisi istenmez veya saklanmaz.</string>
+
+    <string name="tab_chats">Sohbetler</string>
+    <string name="tab_public">Genel</string>
+    <string name="tab_settings">Ayarlar</string>
+
+    <string name="chats_empty">Henüz özel sohbetin yok. Bir kullanıcı adı girerek sohbet isteği gönder.</string>
+    <string name="new_chat_title">Yeni özel sohbet</string>
+    <string name="new_chat_hint">Sohbet etmek istediğin kişinin takma adı</string>
+    <string name="new_chat_send_request">İstek gönder</string>
+    <string name="incoming_requests_title">Gelen istekler</string>
+    <string name="request_accept">Kabul et</string>
+    <string name="request_decline">Reddet</string>
+    <string name="request_sent">İstek gönderildi, karşı tarafın kabul etmesi bekleniyor.</string>
+    <string name="request_pending_banner">%1$s seninle özel sohbet başlatmak istiyor</string>
+    <string name="chat_status_connecting">Bağlanıyor…</string>
+    <string name="chat_status_connected">Uçtan uca bağlı</string>
+    <string name="chat_status_waiting">Karşı taraf çevrimdışı, bağlanınca iletilecek</string>
+
+    <string name="public_chat_tab">Genel Sohbet</string>
+    <string name="public_depo_tab">Depo</string>
+    <string name="public_chat_hint">Herkese açık, herkesin görebildiği bir alandır.</string>
+    <string name="depo_upload">Dosya gönder</string>
+    <string name="depo_empty">Henüz dosya paylaşılmadı. Bir dosya gönderdiğinde, şu an bu sekmeyi açık tutan herkese anında iletilir.</string>
+    <string name="depo_live_notice">Bu dosyalar hiçbir sunucuya kaydedilmez. Yalnızca şu anda bu sekmeyi açık tutan kişilere, cihazdan cihaza anlık olarak gönderilir. Sekmeyi kapatırsan veya kimse bağlı değilse dosya gönderilemez; daha sonra girenler geçmiş dosyaları göremez.</string>
+    <string name="depo_peers_online">%1$d kişi şu anda bağlı</string>
+    <string name="depo_you">Sen</string>
+    <string name="depo_received_suffix"> · indirildi</string>
+
+    <string name="message_input_hint">Mesaj yaz</string>
+    <string name="message_send">Gönder</string>
+    <string name="message_delete_confirm_title">Mesajı sil</string>
+    <string name="message_delete_confirm_body">Bu mesaj hem sende hem karşı tarafta, iz bırakmadan silinecek. Bu geri alınamaz.</string>
+    <string name="message_delete_action">Sil</string>
+    <string name="message_deleted_placeholder">Bu mesaj silindi</string>
+
+    <string name="settings_username">Takma ad</string>
+    <string name="settings_theme">Koyu tema</string>
+    <string name="settings_privacy_title">Gizlilik ve Anonimlik</string>
+    <string name="settings_privacy_body">Hexchat kimlik doğrulaması veya telefon numarası istemez. Özel sohbetlerin cihazlar arasında doğrudan (uçtan uca) kurulur; mesaj içerikleri hiçbir sunucuda saklanmaz. Sildiğin bir mesaj, karşı tarafın cihazından da aynı anda silinir ve hiçbir yerde kopyası kalmaz. Depo\'daki dosyalar da hiçbir sunucuya kaydedilmez; yalnızca o an Genel sekmesini açık tutan kişilere cihazdan cihaza anında iletilir. Genel sohbetin yazı mesajları ise adından da anlaşılacağı gibi herkese açıktır ve sunucuda tutulur; orada yazdığın hiçbir şey özel veya anonim kabul edilmemelidir.</string>
+    <string name="settings_clear_data_title">Verilerimi sıfırla</string>
+    <string name="settings_clear_data_body">Bu cihazdaki tüm özel sohbet geçmişini kalıcı olarak siler.</string>
+    <string name="settings_clear_data_action">Sıfırla</string>
+    <string name="settings_about">Hexchat, sunuculara güvenmeden anonim konuşabilmen için yapıldı. Hiçbir yönetici panelinden mesajlarına erişilmez.</string>
+</resources>
